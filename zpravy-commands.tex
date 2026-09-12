@@ -97,9 +97,15 @@
 {\Large \tyrs #1}
 \end{center}}
 
+% Podpis se nikdy nesmí rozlomit přes stránku ani zůstat sám na další
+% stránce -- minipage drží jméno a roli pohromadě, \nopagebreak ho váže
+% k poslednímu odstavci článku.
 \newcommand{\signature}[2]{%
+  \par\nopagebreak[4]%
   \begin{flushright}
-    \textbf{#1}\\#2
+    \begin{minipage}{\linewidth}\raggedleft
+      \textbf{#1}\\#2
+    \end{minipage}
   \end{flushright}
 }
 
