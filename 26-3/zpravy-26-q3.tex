@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+
+\include{../zpravy-commands.tex}
+
+
+\babelhyphenation{Ra-kou-ska-Uher-ska}
+\begin{document}
+
+%% title
+\newgeometry{margin=1cm}
+\pagecolor{sokolred}P
+\color{white}
+\pagenumbering{gobble}
+\begin{center}
+
+\vspace*{\fill}
+
+{\titlesize \fugner ZPRÁVY}
+
+{\titlesize \tyrs SOKOLA LIBEŇ}
+
+\vspace*{1cm}
+
+{\large ročník LII · číslo 2 · červen 2026}
+
+\vspace*{\fill}
+\end{center}
+
+\clearpage
+\normalcolor
+\nopagecolor
+\pagenumbering{arabic}
+
+%% úvodník
+\pagestyle{uvodnik}
+\newgeometry{margin=1.5cm}
+
+\setlength{\columnsep}{-2.5cm}
+\begin{multicols}{2}
+  {\fontsize{48pt}{57pt} \fugner \color{sokolred} \noindent Úvodník}
+
+  \columnbreak
+
+  \vspace*{-4pt}
+
+  {\hfill\textbf{Vít Jakoubek}}
+
+ \end{multicols}
+
+\vspace*{12pt}
+
+\input{original/1.editorial.docx.tex}
+
+\clearpage
+
+%% termínka
+
+\pagecolor{sokolred}
+\color{white}
+\renewcommand{\arraystretch}{1.2}
+
+\newcommand{\boxheight}{8cm}
+
+\vspace*{\fill}
+\post{TERMÍNOVÁ LISTINA AKCÍ JEDNOTY}
+\vspace*{0pt}
+\begin{center}
+\begin{tikzpicture}
+  \draw [ultra thick,color=white](0.3cm,0cm) rectangle (12.3cm,\boxheight);
+  \fill [color=white] (0cm,0.3cm) rectangle (12cm,\boxheight + 0.3cm)
+  node [pos=.5, color=black] {
+    \begin{tabular}{l  p{6.5cm}}
+      \input{original/termínová listina.docx.tex}
+    \end{tabular}
+  };
+  %  node [color=black] {FOOBAR};
+\end{tikzpicture}
+
+\renewcommand{\arraystretch}{1}
+
+\vspace*{12pt}
+Podrobné informace k~akcím budou zveřejňovány na našich internetových stránkách a distribuovány dalšími obvyklými kanály (cvičitelé, vývěsky, e-mail)
+
+\end{center}
+\vspace*{\fill}
+
+\clearpage
+\nopagecolor
+\normalcolor
+
+%% normální obsah
+\restoregeometry
+\pagestyle{standard}
+
+\input{original/2 Informace od starosty.docx.tex}
+\vspace*{24pt}
+\input{original/3 místonáčelník.docx.tex}
+\vspace*{24pt}
+\input{original/Mladší a starší žákyně.docx.tex}
+\vspace*{24pt}
+\clearpage
+\input{original/Všestrannost - gymnastika ženské složky.docx.tex}
+\vspace*{24pt}
+\clearpage
+\input{original/zpravy_kveten_predskolaci_2026.docx.tex}
+\vspace*{24pt}
+\input{original/zpravy_kveten_RaD_2026.docx.tex}
+
+\input{original/rozlouceni_Pavel.docx.tex}
+
+\input{original/Prispevek 17_SE SOKOLEM DO DIVADLA_2026_05.docx.tex}
+\clearpage
+\input{original/Prispevek 18_ČTENOST ZPRÁV SOKOLA LIBEŇ+BÁSNICKÁ SOUTĚŽ_2026_05.docx.tex}
+\clearpage
+\input{original/SKK.docx.tex}
+\vspace*{24pt}
+\input{original/Oddíl JILM a Veverky.docx.tex}
+\vspace*{24pt}
+\input{original/Káňata.docx.tex}
+
+
+% zadní obálka
+\clearpage
+
+\pagestyle{blank}
+\newgeometry{margin=1cm}
+
+\vspace*{96pt}
+
+\pagecolor{sokolred}
+\color{white}
+
+\noindent {\fontsize{48pt}{56pt}\tyrs
+se sokolským
+
+\vspace*{24pt}
+
+\noindent nazdar!}
+
+\vspace*{\fill}
+
+% \color{black}
+\begin{center}
+Zprávy Sokola Libeň, ročník LII, červen 2026, číslo 2.
+
+\vspace*{6pt}
+
+Vydává Tělocvičná jednota Sokol Libeň, Zenklova 37, Praha 8
+
+\vspace*{12pt}
+
+Na přípravě tohoto čísla se spolu s~autory jednotlivých textů podíleli:
+
+grafická úprava – Martin Burian | jazyková úprava – Martina Waclawičová \\ editor textů – Vít Jakoubek
+\end{center}
+
+\end{document}
