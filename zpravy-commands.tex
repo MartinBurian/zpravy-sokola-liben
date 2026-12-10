@@ -85,17 +85,29 @@
 }
 
 
+% Nadpisy nesmí zůstat samy na konci stránky -- \needspace je přesune
+% na další stránku, pokud pod ně nezbývá místo aspoň na pár řádků textu.
+\usepackage{needspace}
+
+% První odstavec za nadpisem se neodsazuje (stejně jako za \section) --
+% \@afterheading odstraní odsazení následujícího odstavce.
+\makeatletter
 \newcommand{\post}[1]{%
+\needspace{8\baselineskip}%
 \begin{center}
 {\huge \tyrs #1}
-\end{center}
+\end{center}%
+\@restorepar\@endpefalse\@afterindentfalse\@afterheading
 }
 
 \newcommand{\subpost}[1]{%
+\needspace{6\baselineskip}%
 \vspace*{12pt}
 \begin{center}
 {\Large \tyrs #1}
-\end{center}}
+\end{center}%
+\@restorepar\@endpefalse\@afterindentfalse\@afterheading}
+\makeatother
 
 % Podpis se nikdy nesmí rozlomit přes stránku ani zůstat sám na další
 % stránce -- minipage drží jméno a roli pohromadě, \nopagebreak ho váže
